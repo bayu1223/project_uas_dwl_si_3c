@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NegoNago</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-success">
+    
+<!-- navbar -->
+<nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand " href="index.html" ><img src="img/logonegonago.png" alt="" width="40"><span>NegoNago</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#produk">Produk</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Kategori
+          </a>
+          <ul class="dropdown-menu" id="dropdown">
+            <li><a class="dropdown-item" href="handphone.html">Handphone</a></li>
+            <li><a class="dropdown-item" href="laptop.html">Laptop</a></li>
+            <li><a class="dropdown-item" href="tablet.html">Tablet</a></li>
+            <li><a class="dropdown-item" href="headphone.html">Headphone</a></li>
+            <li><a class="dropdown-item" href="smartwatch.html">SmartWatch</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#dropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Lainnya
+          </a>
+          <ul class="dropdown-menu" id="dropdown">
+            <li><a class="dropdown-item" href="#informasi">Informasi</a></li>
+            <li><a class="dropdown-item" href="#tentang">Tentang</a></li>
+          </ul>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<!-- hero konten -->
+<div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="1000">
+      <img src="img/download-_1_.png" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h2 class="text-white">Produk Inspirasi</h2>
+        <p>Temukan gadget terbaru dengan performa terbaik untuk kebutuhan harian dan profesional</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="img/Τα νέα «αναδιπλούμενα» smartphones της Samsung είναι λεπτά και ισχυρά.jfif" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h2 class="text-white">Penyediaan Produk</h2>
+        <p>Kami menhadirkan beragam gadget pilihan dengan teknologi terbaru untuk membantu pengguna bekerja lebih produktif dan nyaman di era digital.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="img/banner.jfif" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5 class="text-black">Aman dan Terjamin</h5>
+        <p class="text-black">Menyediakan informasi ringkas mengenai berbagai produk gadget sebagai bahan referensi bagi pengguna.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!-- produk -->
+ <!-- satu -->
+<div class="row mt-3 m-1 bg-success"  id="produk">
+  <h2 class="text-center mt-4 mb-3 text-white">Produk</h2>
+  <div class="col-sm-3 p-1">
+    <div class="card h-100">
+      <div class="card-body d-flex flex-column">
+        <img src="img/Pova 7.jfif" class="d-block w-100"  alt="...">
+        <h5 class="card-title">Tecno POVA 7</h5>
+        <p class="card-text mb-2 px-2 no-scrollbar" style="max-height: 100px; overflow-y: auto;">Smartphone gaming yang menawarkan beberapa varian seperti POVA 7 4G, POVA 7 5G, POVA 7 Curve 5G, dan POVA 7 Ultra 5G, dengan spesifikasi unggulan seperti baterai besar (hingga 7000 mAh), layar refresh rate tinggi (120Hz/144Hz), dan performa bertenaga dari chipset MediaTek Dimensity atau Helio, menargetkan segmen harga terjangkau hingga menengah dengan fitur gaming dan desain stylish ala kapal luar angkasa. </p>
+        <a href="handphone.html" class="btn btn-primary mt-auto">Selengkapnya</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- dua -->
+  <div class="col-sm-3 p-1">
+    <div class="card h-100">
+      <div class="card-body d-flex flex-column">
+        <img src="img/MSI GL65 GAMING.jfif" class="d-block w-100"  alt="...">
+        <h5 class="card-title">MSI GL65 GAMING</h5>
+        <p class="card-text mb-2 px-2 no-scrollbar" style="max-height: 100px; overflow-y: auto;">Seri laptop gaming kelas menengah dari MSI yang menawarkan performa kuat untuk gaming dan pekerjaan berat, ditenagai prosesor Intel Core generasi 9 atau 10 dan GPU NVIDIA GeForce RTX atau GTX, dengan fitur seperti layar IPS 15.6" FHD (120Hz/144Hz), keyboard SteelSeries RGB, pendingin khusus dengan 7 heatpipe, dan konektivitas lengkap, namun memiliki kelemahan di daya tahan baterai dan suhu yang bisa cukup panas saat bermain game berat. Laptop ini dirancang dengan desain ramping (sleek) dan dilengkapi MSI Dragon Center untuk manajemen performa, menjadikannya pilihan populer untuk gamer kasual hingga profesional di masanya.</p>
+        <a href="laptop.html" class="btn btn-primary mt-auto">Selengkapnya</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- tiga -->
+  <div class="col-sm-3 p-1">
+    <div class="card h-100">
+      <div class="card-body d-flex flex-column">
+        <img src="img/Redmi PAD SE.jfif" class="d-block w-100" alt="...">
+        <h5 class="card-title">Redmi PAD SE</h5>
+        <p class="card-text mb-2 px-2 no-scrollbar" style="max-height: 100px; overflow-y: auto;">Redmi Pad SE adalah tablet terjangkau dari Xiaomi yang menargetkan penggunaan kasual dan hiburan, menawarkan layar 11 inci FHD+ 90Hz, bodi metal premium, quad speaker dengan Dolby Atmos, baterai 8000mAh, dan performa stabil dari chipset Snapdragon 680, menjadikannya pilihan ideal untuk pelajar atau pengguna rumahan dengan harga kompetitif. </p>
+        <a href="tablet.html" class="btn btn-primary mt-auto">Selengkapnya</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- empat -->
+  <div class="col-sm-3 p-1">
+    <div class="card h-100">
+      <div class="card-body d-flex flex-column">
+        <img src="img/Reno 9PRO.jfif" class="d-block w-100" alt="...">
+        <h5 class="card-title">OPPO Reno 9 Pro</h5>
+        <p class="card-textmb-2 px-2 no-scrollbar" style="max-height: 100px; overflow-y: auto;">Smartphone kelas menengah-atas yang menonjol dengan layar AMOLED 120Hz, chipset MediaTek Dimensity 8100-Max, RAM besar (hingga 16GB), dan sistem kamera ganda 50MP (Sony IMX890) dengan pemrosesan gambar MariSilicon X, menawarkan kinerja lancar, desain elegan, dan fotografi yang mumpuni untuk gaming dan tugas berat, serta dilengkapi baterai 4500mAh dengan fast charging 67W. </p>
+        <a href="handphone.html" class="btn btn-primary mt-auto">Selengkapnya</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- produk baris 2 -->
+ <!-- satu -->
+ <div class="row mt-5 m-1 bg-success">
+  <div class="col-sm-3 p-1">
+    <div class="card h-100">
+      <div class="card-body d-flex flex-column">
+        <img src="img/HeadPhone Log-On.jfif" class="d-block w-100"  alt="...">
+        <h5 class="card-title">HeadPhone Log-On</h5>
+        <p class="card-text mb-2 px-2 no-scrollbar" style="max-height: 100px; overflow-y: auto;">LOG-ON, yang menawarkan headphone nirkabel/kabel 2-in-1 dengan fitur seperti Bluetooth 5.3, bass HIFI 3D, slot Micro SD, lampu LED warna-warni, dan mikrofon yang bisa dilepas, dirancang untuk kenyamanan, kualitas suara jernih, dan serbaguna untuk musik maupun gaming. Cara menyambungkannya biasanya dengan menekan tombol power hingga lampu berkedip merah-biru untuk Bluetooth, atau menggunakan kabel aux. </p>
+        <a href="headphone.html" class="btn btn-primary mt-auto">Selengkapnya</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- dua -->
+  <div class="col-sm-3 p-1">
+    <div class="card h-100">
+      <div class="card-body d-flex flex-column">
+        <img src="img/HP Elitebook 745 g3.jfif" class="d-block w-100"  alt="...">
+        <h5 class="card-title">HP EliteBook 745 G3</h5>
+        <p class="card-text mb-2 px-2 no-scrollbar" style="max-height: 100px; overflow-y: auto;">HP EliteBook 745 G3 adalah laptop bisnis 14 inci yang ditenagai prosesor AMD Pro (seri A8, A10, A12) dari generasi ke-3, menawarkan fitur kelas bisnis seperti bodi metalik, keyboard tahan tumpahan dengan lampu latar, berbagai port (USB-C, DisplayPort, VGA, Ethernet), audio B&O, dan opsi keamanan seperti pembaca sidik jari dan slot SIM LTE, dengan konfigurasi layar IPS Full HD (1920x1080) yang baik untuk produktivitas sehari-hari, sering dijual bekas dengan RAM 8GB dan SSD.</p>
+        <a href="laptop.html" class="btn btn-primary mt-auto">Selengkapnya</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- tiga -->
+  <div class="col-sm-3 p-1">
+    <div class="card h-100">
+      <div class="card-body d-flex flex-column">
+        <img src="img/Huafit GTS.jfif" class="d-block w-100" alt="...">
+        <h5 class="card-title">SmartWatch Huafit GTS</h5>
+        <p class="card-text mb-2 px-2 no-scrollbar" style="max-height: 100px; overflow-y: auto;">Huafit GTS adalah smartwatch terjangkau dari merek Huafit (sub-brand Aolon) yang fokus pada kesehatan dan kebugaran, dilengkapi layar sentuh HD, fitur panggilan Bluetooth, pemantauan detak jantung 24 jam, oksigen darah, berbagai mode olahraga, tahan air (IP67/IP68), dan dapat disesuaikan dengan wallpaper kustom, sering kali dipasangkan dengan aplikasi JYouPro untuk sinkronisasi data.</p>
+        <a href="smartwatch.html" class="btn btn-primary mt-auto">Selengkapnya</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- empat -->
+  <div class="col-sm-3 p-1">
+    <div class="card h-100">
+      <div class="card-body d-flex flex-column">
+        <img src="img/Reno 9PRO.jfif" class="d-block w-100" alt="...">
+        <h5 class="card-title">OPPO Reno 9 Pro</h5>
+        <p class="card-textmb-2 px-2 no-scrollbar" style="max-height: 100px; overflow-y: auto;">Smartphone kelas menengah-atas yang menonjol dengan layar AMOLED 120Hz, chipset MediaTek Dimensity 8100-Max, RAM besar (hingga 16GB), dan sistem kamera ganda 50MP (Sony IMX890) dengan pemrosesan gambar MariSilicon X, menawarkan kinerja lancar, desain elegan, dan fotografi yang mumpuni untuk gaming dan tugas berat, serta dilengkapi baterai 4500mAh dengan fast charging 67W. </p>
+        <a href="handphone.html" class="btn btn-primary mt-auto">Selengkapnya</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- informasi -->
+ <div class="mt-5 m-2" id="informasi">
+ <h2 class="text-center mt-5 text-white">Informasi</h2>
+ <div class="row row-cols-1 row-cols-md-2 g-3">
+  <div class="col">
+    <div class="card">
+      <img src="img/beli laptop.jfif" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Kenapa Memilih Website Gadget Kami</h5>
+        <p class="card-text">Website ini dirancang tidak hanya sebagai media penjualan, tetapi juga sebagai sumber informasi yang dapat dipercaya bagi pengguna. Setiap produk yang ditampilkan merupakan gadget resmi dengan kualitas terjamin dan didukung oleh informasi yang jelas. Dengan penyajian yang transparan, pengguna dapat merasa lebih yakin dalam menentukan pilihan tanpa rasa ragu.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="img/The best photo-editing laptops for photographers in 2025.jfif" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Membantu Pengguna Menentukan Pilihan</h5>
+        <p class="card-text">Kami memahami bahwa kebutuhan setiap pengguna berbeda-beda. Oleh karena itu, informasi yang disediakan bertujuan membantu pengguna memilih gadget yang sesuai dengan aktivitas dan kebutuhannya, baik untuk bekerja, belajar, hiburan, maupun penggunaan profesional. Pendekatan informatif ini memudahkan pengguna memahami perbedaan antar produk tanpa harus bergantung pada istilah teknis yang rumit..</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="img/komitmen.jfif" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Komitmen terhadap Kepuasan Penggunae</h5>
+        <p class="card-text">Kami berkomitmen untuk memberikan pengalaman terbaik bagi pengguna melalui penyediaan informasi yang akurat, layanan yang responsif, dan sistem yang mudah digunakan. Dengan komitmen ini, website diharapkan mampu menjadi mitra terpercaya dalam membantu pengguna memilih dan menggunakan gadget secara optimal.</p>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="img/garansi.jfif" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Garansi dan Layanan Purna Jual</h5>
+        <p class="card-text">Kepercayaan pengguna menjadi prioritas utama kami. Oleh karena itu, setiap produk didukung oleh garansi resmi serta layanan purna jual yang jelas. Pengguna dapat memperoleh bantuan teknis, informasi servis, dan kebijakan pengembalian produk secara transparan, sehingga merasa aman setelah melakukan pembelian.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+
+<!-- tentang -->
+ <div class="tentang pt-4" id="tentang">
+    <header class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-3 fw-bold">Tentang Kami</h1>
+            <p class="lead">Membangun masa depan digital yang lebih baik dan inovatif.</p>
+        </div>
+    </header>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="img/tentang.avif" alt="Tim Kami" class="img-fluid about-img">
+                </div>
+                <div class="col-lg-6 text-white">
+                    <h2 class="fw-bold mb-3">Siapa Kami?</h2>
+                    <p class="text">Kami adalah tim profesional yang berdedikasi untuk memberikan solusi kreatif dan teknologi terbaik bagi klien kami. Dimulai sejak Tahun 1945, kami telah membantu banyak bisnis untuk berkembang di era digital.</p>
+                    <p class="text">Misi utama kami adalah memberikan dampak positif melalui desain yang elegan dan fungsionalitas yang kuat.</p>
+                    <div class="row mt-4">
+                        <div class="col-md-6">
+                            <h5 class="fw-bold"><i class="fas fa-check-circle text-primary"></i>Kontak</h5>
+                            <p class="small text">0854778967</p>
+                        </div>
+                        <div class="col-md-6">
+                            <h5 class="fw-bold"><i class="fas fa-check-circle text-primary"></i>Instagram</h5>
+                            <p class="small text">@NegoNago</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-light py-5">
+        <div class="container text-center">
+            <div class="row">
+                <div class="col-md-4">
+                    <h2 class="fw-bold text-primary">4.8</h2>
+                    <p class="text-muted">Rating</p>
+                </div>
+                <div class="col-md-4">
+                    <h2 class="fw-bold text-primary">500+</h2>
+                    <p class="text-muted">Daftar Terjual</p>
+                </div>
+                <div class="col-md-4">
+                    <h2 class="fw-bold text-primary">12</h2>
+                    <p class="text-muted">Penghargaan</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    </div>
+
+<!-- footer -->
+ <div class="bg-dark text-light text-center py-3">
+  <small>© 2026 NegoNago. All Rights Reserved.</small>
+</div>
+<!-- koneksi -->
+<script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
